@@ -39,7 +39,8 @@ const starter=[
 ];
 let products=JSON.parse(localStorage.getItem(KEY)||'null')||starter;let settings=JSON.parse(localStorage.getItem(SET)||'{}');if(!settings.phone)settings.phone='50943449848';let cart=[];
 function saveProducts(){localStorage.setItem(KEY,JSON.stringify(products));}
-const USD_TO_GDS=131;\nfunction money(n){const usd=Number(n)||0;const gds=Math.round(usd*USD_TO_GDS);return '
+const USD_TO_GDS=131;
+function money(n){const usd=Number(n)||0;const gds=Math.round(usd*USD_TO_GDS);return "$"+usd.toFixed(2)+" USD · "+gds.toLocaleString("fr-FR")+" GDS"}
 function renderProducts(){const q=(document.getElementById('search').value||'').toLowerCase();const list=products.filter(p=>(p.name+' '+p.category+' '+p.desc).toLowerCase().includes(q));document.getElementById('productCount').textContent=products.length+' article(s)';document.getElementById('products').innerHTML=list.length?list.map(p=>'<article class="product"><img src="'+safe(p.image)+'" alt="'+safe(p.name)+'" onerror="this.src=\'https://placehold.co/600x700/f0eee9/333?text=Produit\'"><div class="pinfo"><h3>'+safe(p.name)+'</h3><p>'+safe(p.desc||p.category)+'</p><div class="price">'+money(p.price)+'</div><button class="btn dark" onclick="addCart('+p.id+')">Ajouter au panier</button></div></article>').join(''):'<div class="empty">Aucun produit trouvé. Revenez bientôt !</div>'}
 function safe(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function addCart(id){const p=products.find(x=>x.id===id);if(!p)return;cart.push(p);document.getElementById('cartCount').textContent=cart.length}
