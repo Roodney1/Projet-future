@@ -1,17 +1,21 @@
-# QuickWeb Studio
+# WHISKY-FASHION-STORE
 
-Landing page statique pour présenter des services de création de sites web.
+Prototype de boutique en ligne pour une activité de mode en Haïti.
 
-## Services affichés
-- Page professionnelle : à partir de 10 USD
-- Catalogue produits : à partir de 15 USD
-- Site vitrine : à partir de 25 USD
+## Fonctionnalités de démonstration
+- Catalogue avec produits exemples, photos, catégories et prix USD.
+- Recherche de produits et panier.
+- Commande préparée et transmise par WhatsApp après configuration du numéro.
+- Espace administrateur de démonstration pour ajouter et supprimer des produits.
+- Paramétrage du numéro WhatsApp.
 
-## Avant publication
-1. Remplacer l'adresse e-mail de démonstration dans `index.html`.
-2. Ajouter un vrai moyen de contact que vous pouvez utiliser.
-3. Confirmer les prix, le périmètre des services et les modalités de paiement avec chaque client.
-4. Ne promettre aucun résultat commercial garanti.
+## Accès administrateur de démonstration
+Mot de passe provisoire : `WHISKY2026`
 
-## Publication gratuite
-Dans GitHub, ouvrir **Settings → Pages**, choisir **Deploy from a branch**, sélectionner **main** et le dossier **/(root)**, puis enregistrer. GitHub affichera l'adresse du site après le déploiement.
+## Limites importantes avant de vendre ou exploiter le site
+Cette version est un prototype front-end statique. Les produits, paramètres et mot de passe sont conservés dans le stockage local du navigateur. Ils ne sont pas synchronisés entre appareils et l'accès administrateur n'est pas sécurisé : un visiteur techniquement averti peut inspecter ou modifier le code. Ne l'utilisez pas pour gérer des données sensibles ni comme boutique de production avec un vrai compte administrateur.
+
+Pour une boutique exploitable par un acheteur, il faut ajouter un serveur/backend, une base de données, une authentification administrateur sécurisée, des sauvegardes et vérifier les paiements et la livraison. Les commandes WhatsApp ne constituent pas un paiement en ligne. Les prix, stocks, photos, numéro de contact et conditions commerciales doivent être validés par le propriétaire.
+
+## Publication GitHub Pages
+Dans GitHub : **Settings → Pages → Deploy from a branch → main → /(root) → Save**. GitHub affichera l'URL après le déploiement.
