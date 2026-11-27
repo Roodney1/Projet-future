@@ -29,13 +29,13 @@
 
 <div class="overlay" id="cartOverlay"><div class="panel"><div class="panelhead"><h2>Votre panier</h2><button class="close" onclick="closeOverlay('cartOverlay')">Fermer ✕</button></div><div id="cartItems"></div><div class="carttotal" id="cartTotal"></div><button class="btn dark" onclick="checkout()">Envoyer la commande sur WhatsApp</button><p class="muted" style="font-size:12px">La commande sera envoyée au vendeur pour confirmation du stock, de la livraison et du paiement.</p></div></div>
 <script>
-const KEY='whiskyFashionProducts2026',SET='whiskyFashionSettings';
+const KEY='whiskyFashionProducts2026v2',SET='whiskyFashionSettings';
 const starter=[
-{id:1,name:'T-shirt Streetwear',price:22,category:'Vêtements',desc:'T-shirt casual facile à porter au quotidien.',image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85'},
-{id:2,name:'Hoodie Premium',price:38,category:'Vêtements',desc:'Sweat à capuche confortable, style urbain.',image:'https://images.unsplash.com/photo-1556821840-3a63f95609a7?auto=format&fit=crop&w=700&q=85'},
-{id:3,name:'Sneakers rouges',price:55,category:'Chaussures',desc:'Baskets sport et ville pour un look dynamique.',image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85'},
-{id:4,name:'Sac bandoulière',price:28,category:'Accessoires',desc:'Sac pratique pour les sorties et les essentiels.',image:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85'},
-{id:5,name:'Veste casual',price:48,category:'Vêtements',desc:'Veste polyvalente pour compléter une tenue.',image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85'}
+{id:1,name:'T-shirt Oversize Graphique',price:24,category:'Vêtements',desc:'T-shirt ample au style streetwear 2026, facile à associer.',image:'https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?auto=format&fit=crop&w=700&q=85'},
+{id:2,name:'Pantalon Cargo Baggy',price:42,category:'Vêtements',desc:'Coupe ample et poches pratiques pour un look urbain.',image:'https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=700&q=85'},
+{id:3,name:'Sneakers Rétro',price:58,category:'Chaussures',desc:'Baskets au style rétro, adaptées aux tenues du quotidien.',image:'https://images.unsplash.com/photo-1542291026-7eec264c27ff?auto=format&fit=crop&w=700&q=85'},
+{id:4,name:'Sac Crossbody',price:29,category:'Accessoires',desc:'Petit sac bandoulière pratique pour transporter ses essentiels.',image:'https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=700&q=85'},
+{id:5,name:'Veste Sport Windbreaker',price:46,category:'Vêtements',desc:'Veste légère d’inspiration sportive, pratique pour superposer les tenues.',image:'https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=700&q=85'}
 ];
 let products=JSON.parse(localStorage.getItem(KEY)||'null')||starter;let settings=JSON.parse(localStorage.getItem(SET)||'{}');if(!settings.phone)settings.phone='50943449848';let cart=[];
 function saveProducts(){localStorage.setItem(KEY,JSON.stringify(products));}
